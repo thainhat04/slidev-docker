@@ -1,0 +1,10 @@
+:root {
+    --slidev-theme-primary: #2563eb;
+    /* Docker blue */
+    --slidev-theme-secondary: #38bdf8;
+    /* Sky blue accent */
+    --slidev-theme-background: #f8fafc;
+    --slidev-theme-foreground: #0f172a;
+    --slidev-theme-code: #1e293b;
+    --slidev-theme-selection: #93c5fd;
+}
